@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="contactTitle contactDesc">
+  <title id="contactTitle">Contact map illustration</title>
+  <desc id="contactDesc">A stylised service area map with route markers and leaf accents.</desc>
+  <rect width="800" height="620" rx="36" fill="#f6f2ea" />
+  <rect x="104" y="96" width="592" height="428" rx="28" fill="#ffffff" stroke="#d4ddd1" stroke-width="8" />
+  <path d="M174 180C250 142 326 152 392 194C458 236 530 248 624 218" fill="none" stroke="#d9e9d7" stroke-width="44" stroke-linecap="round" />
+  <path d="M190 388C280 326 374 316 460 354C520 380 572 384 618 358" fill="none" stroke="#f1e1d4" stroke-width="34" stroke-linecap="round" />
+  <path d="M246 180C266 180 284 198 284 222C284 268 246 298 246 298C246 298 208 268 208 222C208 198 226 180 246 180Z" fill="#2f6548" />
+  <circle cx="246" cy="222" r="18" fill="#ffffff" />
+  <path d="M474 254C494 254 512 272 512 296C512 342 474 372 474 372C474 372 436 342 436 296C436 272 454 254 474 254Z" fill="#c57a45" />
+  <circle cx="474" cy="296" r="18" fill="#ffffff" />
+  <path d="M602 160C622 160 640 178 640 202C640 248 602 278 602 278C602 278 564 248 564 202C564 178 582 160 602 160Z" fill="#89a96d" />
+  <circle cx="602" cy="202" r="18" fill="#ffffff" />
+  <rect x="152" y="426" width="218" height="54" rx="18" fill="#eef4ec" />
+  <rect x="400" y="426" width="250" height="54" rx="18" fill="#f7e3d6" />
+  <path d="M126 520C174 468 262 458 314 500" fill="none" stroke="#89a96d" stroke-width="10" stroke-linecap="round" />
+  <path d="M642 530C598 492 522 488 474 520" fill="none" stroke="#2f6548" stroke-width="10" stroke-linecap="round" />
+</svg>

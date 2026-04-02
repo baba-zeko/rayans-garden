@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="checklistTitle checklistDesc">
+  <title id="checklistTitle">Seasonal checklist illustration</title>
+  <desc id="checklistDesc">A checklist board divided by seasons with garden icons.</desc>
+  <rect width="800" height="620" rx="36" fill="#f6f2ea" />
+  <rect x="138" y="90" width="524" height="442" rx="28" fill="#ffffff" stroke="#d4ddd1" stroke-width="8" />
+  <rect x="182" y="146" width="190" height="140" rx="18" fill="#eef4ec" />
+  <rect x="428" y="146" width="190" height="140" rx="18" fill="#f7e3d6" />
+  <rect x="182" y="326" width="190" height="140" rx="18" fill="#ecf2df" />
+  <rect x="428" y="326" width="190" height="140" rx="18" fill="#efe8d8" />
+  <text x="224" y="188" font-family="Trebuchet MS, sans-serif" font-size="26" font-weight="700" fill="#2f6548">SPRING</text>
+  <text x="476" y="188" font-family="Trebuchet MS, sans-serif" font-size="26" font-weight="700" fill="#a35e32">SUMMER</text>
+  <text x="230" y="368" font-family="Trebuchet MS, sans-serif" font-size="26" font-weight="700" fill="#607b47">AUTUMN</text>
+  <text x="486" y="368" font-family="Trebuchet MS, sans-serif" font-size="26" font-weight="700" fill="#72624d">WINTER</text>
+  <path d="M220 228L236 244L270 210" fill="none" stroke="#2f6548" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M466 228L482 244L516 210" fill="none" stroke="#c57a45" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M220 408L236 424L270 390" fill="none" stroke="#89a96d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M466 408L482 424L516 390" fill="none" stroke="#8f7c61" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="310" y="44" width="180" height="52" rx="18" fill="#2f6548" />
+  <text x="346" y="78" font-family="Trebuchet MS, sans-serif" font-size="24" font-weight="700" fill="#ffffff">CHECKLIST</text>
+</svg>

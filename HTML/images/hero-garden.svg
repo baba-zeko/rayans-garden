@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Gardens hero illustration</title>
+  <desc id="heroDesc">A bright garden scene with raised beds, plants, and a greenhouse.</desc>
+  <defs>
+    <linearGradient id="heroSky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fbf4" />
+      <stop offset="100%" stop-color="#dcead5" />
+    </linearGradient>
+    <linearGradient id="heroGround" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#8fb36f" />
+      <stop offset="100%" stop-color="#4d7b57" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="620" rx="36" fill="url(#heroSky)" />
+  <circle cx="618" cy="112" r="58" fill="#ffd991" />
+  <path d="M0 382C90 324 186 308 290 334C388 358 482 362 588 326C658 302 724 296 800 320V620H0Z" fill="#c5ddaf" />
+  <path d="M0 434C100 390 208 382 314 408C430 436 542 442 654 404C706 388 756 384 800 392V620H0Z" fill="url(#heroGround)" />
+  <rect x="462" y="186" width="210" height="182" rx="14" fill="#f3f8f0" stroke="#4f7a55" stroke-width="8" />
+  <path d="M462 368L567 232L672 368" fill="#dfeee0" stroke="#4f7a55" stroke-width="8" />
+  <path d="M567 186V368" stroke="#4f7a55" stroke-width="8" />
+  <path d="M485 222H649" stroke="#8fb36f" stroke-width="6" stroke-linecap="round" />
+  <path d="M485 266H649" stroke="#8fb36f" stroke-width="6" stroke-linecap="round" />
+  <path d="M485 310H649" stroke="#8fb36f" stroke-width="6" stroke-linecap="round" />
+  <rect x="92" y="392" width="156" height="84" rx="12" fill="#8f5f3d" />
+  <rect x="274" y="414" width="164" height="84" rx="12" fill="#7c5032" />
+  <rect x="124" y="368" width="8" height="22" fill="#2f6548" />
+  <path d="M128 368C104 352 100 326 126 314C142 322 146 346 128 368Z" fill="#4d9a5f" />
+  <path d="M128 364C150 348 154 324 130 314C118 320 112 344 128 364Z" fill="#6cb76f" />
+  <rect x="172" y="354" width="8" height="32" fill="#2f6548" />
+  <path d="M176 358C154 344 150 320 176 308C192 314 194 338 176 358Z" fill="#4d9a5f" />
+  <path d="M176 354C198 342 202 320 180 308C166 316 162 338 176 354Z" fill="#7dbd69" />
+  <rect x="222" y="362" width="8" height="30" fill="#2f6548" />
+  <path d="M226 364C204 350 202 328 226 316C244 322 244 346 226 364Z" fill="#69b86d" />
+  <rect x="316" y="390" width="8" height="26" fill="#2f6548" />
+  <path d="M320 390C300 378 296 356 318 344C334 350 338 372 320 390Z" fill="#7dbd69" />
+  <path d="M320 388C340 376 344 354 322 344C308 350 304 372 320 388Z" fill="#4d9a5f" />
+  <rect x="364" y="378" width="8" height="36" fill="#2f6548" />
+  <path d="M368 380C346 364 344 338 368 326C386 334 390 360 368 380Z" fill="#6cb76f" />
+  <circle cx="94" cy="172" r="20" fill="#c57a45" />
+  <rect x="86" y="186" width="16" height="80" rx="8" fill="#2f6548" />
+  <path d="M82 262H106L126 334H62Z" fill="#edebe0" stroke="#4f7a55" stroke-width="6" />
+  <path d="M78 312H110" stroke="#4f7a55" stroke-width="5" stroke-linecap="round" />
+  <path d="M606 414C640 414 670 438 680 470H538C548 438 574 414 606 414Z" fill="#274f39" opacity="0.24" />
+</svg>

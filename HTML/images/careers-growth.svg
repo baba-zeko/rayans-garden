@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="careersTitle careersDesc">
+  <title id="careersTitle">Careers growth illustration</title>
+  <desc id="careersDesc">A team scene with plants, laptops, and growth shapes.</desc>
+  <rect width="800" height="620" rx="36" fill="#eef5ec" />
+  <circle cx="604" cy="110" r="56" fill="#ffe1b0" />
+  <rect x="118" y="330" width="560" height="164" rx="26" fill="#ffffff" stroke="#d4ddd1" stroke-width="8" />
+  <rect x="152" y="364" width="156" height="96" rx="18" fill="#dbead7" />
+  <rect x="336" y="364" width="156" height="96" rx="18" fill="#f7e3d6" />
+  <rect x="520" y="364" width="124" height="96" rx="18" fill="#eef4ec" />
+  <circle cx="206" cy="250" r="48" fill="#2f6548" />
+  <circle cx="206" cy="188" r="34" fill="#f2d4b2" />
+  <rect x="166" y="288" width="80" height="60" rx="18" fill="#c57a45" />
+  <circle cx="410" cy="250" r="48" fill="#89a96d" />
+  <circle cx="410" cy="188" r="34" fill="#f2d4b2" />
+  <rect x="370" y="288" width="80" height="60" rx="18" fill="#2f6548" />
+  <circle cx="594" cy="250" r="48" fill="#c57a45" />
+  <circle cx="594" cy="188" r="34" fill="#f2d4b2" />
+  <rect x="554" y="288" width="80" height="60" rx="18" fill="#89a96d" />
+  <path d="M720 498C650 450 564 438 476 446C366 456 304 474 220 520H720Z" fill="#8fb36f" opacity="0.4" />
+  <rect x="98" y="474" width="24" height="70" rx="10" fill="#7d5b3f" />
+  <path d="M110 474C72 444 72 390 112 374C150 390 148 444 110 474Z" fill="#67ab64" />
+  <path d="M110 470C144 446 150 398 118 376C90 390 82 438 110 470Z" fill="#8bc16b" />
+</svg>

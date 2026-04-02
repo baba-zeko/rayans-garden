@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="oddboxTitle oddboxDesc">
+  <title id="oddboxTitle">Oddbox illustration</title>
+  <desc id="oddboxDesc">A gardening box with unusual vegetables and seed packets.</desc>
+  <rect width="800" height="620" rx="36" fill="#eef6e8" />
+  <circle cx="638" cy="126" r="58" fill="#ffdba7" />
+  <path d="M0 468C152 404 320 406 454 438C574 466 682 470 800 434V620H0Z" fill="#bdd7ac" />
+  <path d="M208 242L400 170L598 242L542 468H258Z" fill="#9a6a42" />
+  <path d="M208 242L400 298L598 242L400 176Z" fill="#b47a4f" />
+  <path d="M314 258L342 186L386 208L354 280Z" fill="#8cbf59" />
+  <circle cx="330" cy="176" r="28" fill="#6fa73e" />
+  <path d="M446 284C412 252 418 198 462 186C498 222 494 272 446 284Z" fill="#f06a40" />
+  <path d="M444 284C474 248 522 240 552 264C524 294 476 302 444 284Z" fill="#4f9448" />
+  <rect x="432" y="168" width="8" height="126" rx="4" fill="#2f6548" />
+  <rect x="284" y="340" width="126" height="102" rx="12" fill="#f5f0df" stroke="#4f7a55" stroke-width="6" />
+  <text x="304" y="388" font-family="Trebuchet MS, sans-serif" font-size="28" font-weight="700" fill="#2f6548">SEEDS</text>
+  <path d="M454 360C498 328 552 334 584 374C538 404 480 402 454 360Z" fill="#f5d454" />
+  <path d="M574 376C610 340 654 340 694 370C650 406 604 408 574 376Z" fill="#81533a" />
+  <circle cx="624" cy="368" r="26" fill="#f0e5cc" />
+  <path d="M624 348V390" stroke="#2f6548" stroke-width="6" stroke-linecap="round" />
+  <path d="M606 366H642" stroke="#2f6548" stroke-width="6" stroke-linecap="round" />
+  <path d="M196 482C240 444 302 430 370 430C438 430 518 448 598 500H160C164 492 178 486 196 482Z" fill="#2f6548" opacity="0.18" />
+</svg>

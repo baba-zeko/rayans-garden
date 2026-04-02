@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="sunriseTitle sunriseDesc">
+  <title id="sunriseTitle">Sample sunrise garden entry</title>
+  <desc id="sunriseDesc">A sunrise scene over flower beds and a garden path.</desc>
+  <rect width="800" height="620" rx="36" fill="#f9efe4" />
+  <circle cx="592" cy="138" r="72" fill="#ffd49d" />
+  <path d="M0 420C120 356 260 356 386 396C500 432 640 434 800 388V620H0Z" fill="#b7d29d" />
+  <path d="M0 468C124 420 266 420 396 452C520 482 648 486 800 438V620H0Z" fill="#5f8c57" />
+  <path d="M206 504C278 426 340 374 404 330C474 372 536 424 598 504" fill="none" stroke="#f6f1e7" stroke-width="18" stroke-linecap="round" />
+  <circle cx="236" cy="392" r="24" fill="#e27d8f" />
+  <circle cx="282" cy="364" r="22" fill="#f3be64" />
+  <circle cx="336" cy="382" r="20" fill="#8bb5e3" />
+  <circle cx="468" cy="376" r="24" fill="#d06f8b" />
+  <circle cx="514" cy="350" r="22" fill="#f1ca69" />
+  <circle cx="566" cy="384" r="22" fill="#87b6d9" />
+</svg>

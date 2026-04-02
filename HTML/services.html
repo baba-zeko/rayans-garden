@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rayan's Garden | الخدمات</title>
+  <meta name="description" content="تعرف على خدمات Rayan's Garden الأساسية: سجل النبات، مسابقة التصوير، الاستبيان الموسمي، ومحادثة النصائح.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+
+  <main id="main-content">
+    <section class="section-small">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <span class="badge">الخدمات</span>
+          <h1>أربع خدمات بسيطة داخل الموقع</h1>
+          <p class="lead">الخدمات هنا مختصرة وسهلة، وتركز على الدعم العملي للمستخدمين.</p>
+        </div>
+        <div class="hero-media">
+          <img src="images/services-hub.svg" alt="رسم توضيحي لخدمات رقمية داخل موقع زراعي.">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container service-list">
+        <article class="service-card">
+          <h2>سجل النبات</h2>
+          <p>مساحة بسيطة لتدوين ملاحظات النمو والتقدم خلال الزراعة.</p>
+        </article>
+        <article class="service-card">
+          <h2>مسابقة التصوير</h2>
+          <p>يمكنك الانتقال إلى صفحة المسابقة وإرسال صورة من حديقتك.</p>
+        </article>
+        <article class="service-card">
+          <h2>استبيان موسمي</h2>
+          <p>صوت للموضوع الذي تريد أن يركز عليه الموقع لاحقاً.</p>
+        </article>
+        <article class="service-card">
+          <h2>محادثة النصائح</h2>
+          <p>واجهة محادثة بسيطة تعطي رداً أولياً بدون نظام خلفي.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-column">
+        <article class="poll-box">
+          <h2>استبيان موسمي</h2>
+          <form id="seasonal-poll-form">
+            <fieldset>
+              <legend class="sr-only">اختر موضوعاً للاستبيان</legend>
+              <div class="poll-options">
+                <label class="poll-option" for="poll-greenhouse">
+                  <input id="poll-greenhouse" type="radio" name="poll-topic" value="إرشادات البيوت الزجاجية">
+                  <span>إرشادات البيوت الزجاجية</span>
+                </label>
+                <label class="poll-option" for="poll-maintenance">
+                  <input id="poll-maintenance" type="radio" name="poll-topic" value="أفكار لصيانة سهلة">
+                  <span>أفكار لصيانة سهلة</span>
+                </label>
+                <label class="poll-option" for="poll-beginners">
+                  <input id="poll-beginners" type="radio" name="poll-topic" value="نباتات مناسبة للمبتدئين">
+                  <span>نباتات مناسبة للمبتدئين</span>
+                </label>
+              </div>
+            </fieldset>
+            <button class="button" type="submit">أرسل التصويت</button>
+            <p class="field-error" data-poll-error aria-live="polite"></p>
+          </form>
+          <div class="poll-results" data-poll-results aria-live="polite"></div>
+        </article>
+
+        <article class="chat-box">
+          <h2>محادثة النصائح</h2>
+          <div class="chat-log" data-chat-log aria-live="polite">
+            <div class="chat-message assistant">مرحباً، اكتب سؤالاً بسيطاً عن الزراعة وسنقترح لك خطوة أولى.</div>
+          </div>
+          <form class="chat-form" data-chat-form>
+            <label class="sr-only" for="chat-message">اكتب سؤالك</label>
+            <input id="chat-message" type="text" placeholder="مثال: كيف أعتني بالبذور؟">
+            <button class="button-secondary" type="submit">إرسال</button>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>

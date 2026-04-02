@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="flourishTitle flourishDesc">
+  <title id="flourishTitle">Flourish illustration</title>
+  <desc id="flourishDesc">A gardening box with a watering can, trays, seeds, and soap.</desc>
+  <rect width="800" height="620" rx="36" fill="#f8f0e6" />
+  <path d="M0 478C154 438 320 438 448 458C576 478 684 478 800 448V620H0Z" fill="#d8e7d0" />
+  <rect x="176" y="274" width="282" height="196" rx="20" fill="#b98056" />
+  <rect x="198" y="246" width="242" height="46" rx="18" fill="#c78c60" />
+  <path d="M258 274L286 206H358L330 274Z" fill="#8eba63" />
+  <path d="M306 206C290 182 290 156 322 144C350 160 350 184 334 206Z" fill="#5a9b50" />
+  <rect x="498" y="258" width="120" height="142" rx="16" fill="#5d8e86" />
+  <circle cx="560" cy="320" r="36" fill="#eef5f2" />
+  <path d="M616 278C676 282 694 340 648 372" fill="none" stroke="#5d8e86" stroke-width="16" stroke-linecap="round" />
+  <path d="M522 258V224C522 202 538 188 562 188C586 188 602 202 602 224V258" fill="none" stroke="#5d8e86" stroke-width="14" stroke-linecap="round" />
+  <rect x="504" y="430" width="122" height="68" rx="16" fill="#f2e7cf" stroke="#947856" stroke-width="6" />
+  <circle cx="532" cy="464" r="10" fill="#c57a45" />
+  <circle cx="560" cy="464" r="10" fill="#89a96d" />
+  <circle cx="588" cy="464" r="10" fill="#2f6548" />
+  <rect x="262" y="370" width="154" height="86" rx="16" fill="#f7f4eb" stroke="#7fa15f" stroke-width="6" />
+  <path d="M278 402H400" stroke="#89a96d" stroke-width="6" stroke-linecap="round" />
+  <path d="M278 430H400" stroke="#89a96d" stroke-width="6" stroke-linecap="round" />
+  <rect x="112" y="398" width="92" height="92" rx="18" fill="#faf7f0" stroke="#d1b893" stroke-width="6" />
+  <path d="M126 444C136 420 162 414 188 426C184 454 160 468 126 444Z" fill="#c57a45" />
+  <path d="M134 448C144 426 170 420 194 430C190 456 166 470 134 448Z" fill="#8cbf59" opacity="0.92" />
+</svg>

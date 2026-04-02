@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="harvestTitle harvestDesc">
+  <title id="harvestTitle">Sample harvest entry</title>
+  <desc id="harvestDesc">A basket filled with vegetables and herbs.</desc>
+  <rect width="800" height="620" rx="36" fill="#f6f1e7" />
+  <path d="M0 478C160 430 324 428 468 452C606 474 694 474 800 446V620H0Z" fill="#dbe8d3" />
+  <path d="M206 420C228 320 300 266 400 266C500 266 572 320 594 420" fill="none" stroke="#a6734c" stroke-width="24" stroke-linecap="round" />
+  <rect x="190" y="384" width="420" height="126" rx="28" fill="#b27a4e" />
+  <path d="M216 416H584" stroke="#8f613d" stroke-width="10" stroke-linecap="round" />
+  <path d="M216 452H584" stroke="#8f613d" stroke-width="10" stroke-linecap="round" />
+  <path d="M216 488H584" stroke="#8f613d" stroke-width="10" stroke-linecap="round" />
+  <circle cx="290" cy="332" r="46" fill="#f06a40" />
+  <rect x="284" y="278" width="12" height="58" rx="6" fill="#2f6548" />
+  <path d="M292 282C272 258 274 232 300 220C322 236 320 258 292 282Z" fill="#5aa251" />
+  <path d="M430 334C388 298 392 244 438 226C480 260 478 314 430 334Z" fill="#f5d454" />
+  <path d="M422 332C456 300 508 294 542 320C510 350 460 356 422 332Z" fill="#4f9a5a" />
+  <rect x="426" y="210" width="10" height="130" rx="5" fill="#2f6548" />
+  <path d="M540 354C516 320 522 280 562 266C596 298 590 338 540 354Z" fill="#8e59a6" />
+  <path d="M604 356C578 320 584 282 624 268C656 298 654 338 604 356Z" fill="#70b86b" />
+</svg>

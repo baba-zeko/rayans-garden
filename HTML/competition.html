@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rayan's Garden | المسابقة</title>
+  <meta name="description" content="صفحة مسابقة التصوير في Rayan's Garden مع نموذج رفع صورة ووصف قصير ورسالة نجاح.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+
+  <main id="main-content">
+    <section class="section-small">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <span class="badge">مسابقة التصوير</span>
+          <h1>أرسل صورة من حديقتك</h1>
+          <p class="lead">قواعد المسابقة بسيطة: صورة واحدة، وصف قصير، وبيانات تواصل صحيحة.</p>
+          <ul class="list-clean">
+            <li>ارفع صورة واضحة.</li>
+            <li>اكتب وصفاً قصيراً للصورة.</li>
+            <li>تأكد من صحة البريد الإلكتروني.</li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <img src="images/gallery-sunrise.svg" alt="رسم توضيحي لصورة حديقة مضيئة في الصباح.">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-card">
+        <h2>نموذج المشاركة</h2>
+        <form data-form="competition" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="entry-name">الاسم</label>
+              <input id="entry-name" name="entry-name" type="text" autocomplete="name">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group">
+              <label for="entry-email">البريد الإلكتروني</label>
+              <input id="entry-email" name="entry-email" type="email" autocomplete="email">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group full">
+              <label for="entry-photo">رفع الصورة</label>
+              <input id="entry-photo" name="entry-photo" type="file" accept="image/*">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="form-group full">
+              <label for="entry-description">وصف الصورة</label>
+              <textarea id="entry-description" name="entry-description"></textarea>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="button-row">
+            <button class="button" type="submit">إرسال المشاركة</button>
+          </div>
+          <div class="form-success" hidden aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>

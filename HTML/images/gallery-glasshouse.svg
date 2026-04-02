@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="glasshouseTitle glasshouseDesc">
+  <title id="glasshouseTitle">Sample greenhouse entry</title>
+  <desc id="glasshouseDesc">A neat greenhouse with shelves, trays, and young plants.</desc>
+  <rect width="800" height="620" rx="36" fill="#edf3ec" />
+  <path d="M0 474C124 430 260 426 392 448C536 472 650 474 800 438V620H0Z" fill="#c5ddaf" />
+  <rect x="170" y="140" width="460" height="346" rx="20" fill="#f6fbf5" stroke="#4f7a55" stroke-width="10" />
+  <path d="M170 486L400 226L630 486" fill="#e3f0e2" stroke="#4f7a55" stroke-width="10" />
+  <path d="M400 140V486" stroke="#4f7a55" stroke-width="10" />
+  <path d="M232 212H568" stroke="#8fb36f" stroke-width="8" stroke-linecap="round" />
+  <path d="M210 286H590" stroke="#8fb36f" stroke-width="8" stroke-linecap="round" />
+  <path d="M194 360H606" stroke="#8fb36f" stroke-width="8" stroke-linecap="round" />
+  <rect x="234" y="378" width="130" height="52" rx="12" fill="#8f613d" />
+  <rect x="436" y="378" width="130" height="52" rx="12" fill="#8f613d" />
+  <rect x="252" y="332" width="16" height="46" rx="8" fill="#2f6548" />
+  <path d="M260 334C236 318 234 288 258 276C278 288 280 318 260 334Z" fill="#6cb76f" />
+  <rect x="476" y="324" width="16" height="54" rx="8" fill="#2f6548" />
+  <path d="M484 324C462 310 460 280 484 266C506 280 508 308 484 324Z" fill="#7dbd69" />
+  <circle cx="626" cy="104" r="34" fill="#ffd99b" />
+</svg>
